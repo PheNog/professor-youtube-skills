@@ -1,0 +1,15 @@
+# Material do curso nunca entra aqui
+transcricoes/
+quadros/
+_quadros-30s/
+*.mp4
+*.mkv
+*.webm
+*.srt
+*.vtt
+
+.env
+__pycache__/
+*.pyc
+/mineracao/
+/capas/
